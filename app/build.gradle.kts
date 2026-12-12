@@ -6,11 +6,11 @@ plugins {
 }
 
 android {
-    namespace = "uz.bahrom.note"
+    namespace = "uz.bakhrom.note"
     compileSdk = 34
 
     defaultConfig {
-        applicationId = "uz.bahrom.note"
+        applicationId = "uz.bakhrom.note"
         minSdk = 24
         targetSdk = 34
         versionCode = 1

@@ -1,18 +1,39 @@
 <resources>
     <string name="app_name">Note</string>
-    <string name="my_name">Bahrom Primqulov</string>
-    <string name="text_1">• Experience the power of organized note-taking with our app. Stay on top of your tasks and ideas effortlessly.</string>
-    <string name="text_2">• Say goodbye to scattered notes and hello to streamlined productivity. Our app keeps your notes organized and accessible.</string>
-    <string name="text_3">• Whether you\'re a student, professional, or creative thinker, our note app is designed to meet your note-taking needs.</string>
-    <string name="text_4">• Stay productive on the go with our mobile note app. Access your notes from anywhere, anytime.</string>
-    <string name="text_5">• Discover the simplicity of note-taking with our user-friendly app. Write, edit, and manage your notes with ease.</string>
-    <string name="text_6">• Protect your ideas with our secure note app. Your notes are safe and private, just like your thoughts.</string>
-    <string name="text_7">• Customize your note-taking experience with our app. Choose fonts, themes, and layouts that suit your style.</string>
-    <string name="text_8">• About GITA ACADEMY:\nThis app was developed by Bahrom Primqulov, a student at GITA ACADEMY, as part of programming studies. Your support is greatly appreciated.</string>
-    <string name="text_9">• Design by Divya Kelaskar, taken from Figma</string>
-    <string name="contact_me">• Contact with Bahrom Primqulov:</string>
-    <string name="contact_gita">• Contact with GITA ACADEMY:</string>
     <string name="notes">Notes</string>
-    <string name="title">Title</string>
-    <string name="updated_at">Updated At</string>
+    <string name="search_hint">Search notes</string>
+    <string name="new_note">New note</string>
+    <string name="about">About</string>
+    <string name="back">Back</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="cancel">Cancel</string>
+
+    <plurals name="note_count">
+        <item quantity="one">%d note</item>
+        <item quantity="other">%d notes</item>
+    </plurals>
+    <string name="empty_title">No notes yet</string>
+    <string name="empty_text">Tap “New note” to write your first one.</string>
+    <string name="nothing_found_title">Nothing found</string>
+    <string name="nothing_found_text">No note matches “%s”.</string>
+
+    <string name="title_hint">Title</string>
+    <string name="body_hint">Start writing…</string>
+    <string name="edited_at">Edited %s</string>
+    <string name="delete_question">Delete this note?</string>
+    <string name="delete_warning">It cannot be restored.</string>
+    <string name="empty_note_not_saved">An empty note was not saved</string>
+
+    <string name="version">Version %s</string>
+    <string name="about_text">A simple, fast notebook. Notes are stored only on this device and are saved automatically when you leave the editor.</string>
+    <string name="developer">Developer</string>
+    <string name="my_name">Bahrom Primqulov</string>
+    <string name="developer_text">Android developer. This app was built as a study project at GITA Academy.</string>
+    <string name="academy">GITA Academy</string>
+    <string name="academy_text">The programming academy where this app was made.</string>
+    <string name="telegram">Telegram</string>
+    <string name="github">GitHub</string>
+    <string name="instagram">Instagram</string>
+    <string name="youtube">YouTube</string>
 </resources>

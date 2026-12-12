@@ -17,11 +17,9 @@
             android:name=".ui.screens.InfoActivity"
             android:exported="false" />
         <activity
-            android:name=".ui.screens.UpdateNoteActivity"
-            android:exported="false" />
-        <activity
-            android:name=".ui.screens.AddNoteActivity"
-            android:exported="false" />
+            android:name=".ui.screens.NoteEditorActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".ui.screens.MainActivity"
             android:exported="true" >
